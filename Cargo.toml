@@ -1,0 +1,9 @@
+[package]
+name = "anti-reversing-compiler"
+version = "0.1.0"
+edition = "2021"
+description = "A modular pipeline for C source-to-source obfuscation and security analysis"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rand = "0.8"
