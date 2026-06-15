@@ -197,4 +197,3 @@ This mode:
 ## License
 
 MIT
- 
